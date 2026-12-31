@@ -3,12 +3,8 @@ import { Editor } from "@/components/Editor";
 
 export default function Home() {
   return (
-    <>
-      <main className="flex min-h-screen flex-col items-center justify-between p-24">
-        <div className="z-10 w-full max-w-5xl items-center justify-between font-mono text-sm lg:flex">
-          <Editor />
-        </div>
-      </main>
-    </>
+    <main className="h-screen w-screen overflow-hidden">
+      <Editor />
+    </main>
   );
 }

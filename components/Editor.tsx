@@ -21,9 +21,11 @@ export function Editor() {
     }, [text, loaded]);
 
     return (
-        <>
-        <TextArea value={text} onChange={setText} placeholder="Enter text here..." />
-        <Button label="Show text" onClick={() => alert(text)} />
-        </>
+        <div className="relative h-full w-full">
+            <TextArea value={text} onChange={setText} placeholder="Enter text here..." />
+            <div className="absolute bottom-4 right-4">
+                <Button label="Clear" onClick={() => setText("")} />
+            </div>
+        </div>
     );
 }
